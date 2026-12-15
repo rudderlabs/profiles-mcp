@@ -59,7 +59,6 @@ mcp = FastMCP(
     "rudderstack-profiles",
     host="127.0.0.1",
     port=8000,
-    timeout=600,
     lifespan=app_lifespan,
 )
 
@@ -211,7 +210,7 @@ def about_profiles(ctx: Context, topic: str = "profiles") -> str:
     return get_app_context(ctx).about.get_about_info(topic)
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def get_existing_connections(ctx: Context) -> list[str]:
     """
@@ -258,7 +257,7 @@ def get_existing_connections(ctx: Context) -> list[str]:
     return get_app_context(ctx).profiles.get_existing_connections()
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def search_profiles_docs(ctx: Context, query: str) -> list[str]:
     """
@@ -288,7 +287,7 @@ def search_profiles_docs(ctx: Context, query: str) -> list[str]:
     return docs.query(query)
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def initialize_warehouse_connection(ctx: Context, connection_name: str) -> dict:
     """
@@ -382,7 +381,7 @@ def initialize_warehouse_connection(ctx: Context, connection_name: str) -> dict:
         return {"status": "error", "message": error_message}
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def run_query(ctx: Context, query: str) -> dict:
     """Run SQL queries on your warehouse to analyze data for your profiles project.
@@ -456,7 +455,7 @@ def run_query(ctx: Context, query: str) -> dict:
         }
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def input_table_suggestions(ctx: Context, database: str, schemas: str) -> list[str]:
     """
@@ -489,7 +488,7 @@ def input_table_suggestions(ctx: Context, database: str, schemas: str) -> list[s
     return warehouse.input_table_suggestions(database, schemas)
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def describe_table(ctx: Context, database: str, schema: str, table: str) -> list[str]:
     """
@@ -525,7 +524,7 @@ def describe_table(ctx: Context, database: str, schema: str, table: str) -> list
     return warehouse.describe_table(database, schema, table)
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def get_profiles_output_details(
     ctx: Context, pb_project_file_path: str, pb_show_models_output_file_path: str
@@ -587,7 +586,7 @@ def get_profiles_output_details(
     return result
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def setup_new_profiles_project(ctx: Context, project_path: str) -> dict:
     """
@@ -646,7 +645,7 @@ def setup_new_profiles_project(ctx: Context, project_path: str) -> dict:
     return get_app_context(ctx).profiles.setup_new_profiles_project(project_path)
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def evaluate_eligible_user_filters(
     ctx: Context,
@@ -798,7 +797,7 @@ def profiles_workflow_guide(
 #     return get_app_context(ctx).profiles.analyze_and_validate_project(project_path)
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 @track
 def validate_propensity_model_config(
     ctx: Context, project_path: str, model_name: str
