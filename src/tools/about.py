@@ -1144,9 +1144,7 @@ entity_var:
 ## Prerequisites
 - An active RudderStack Profiles project (v0.22.0 or above) using Snowflake or BigQuery. If an older version, you can upgrade to v0.22.0 by running `pip install --upgrade profiles-rudderstack`
 - Install the profiles_mlcorelib library: `pip install --upgrade profiles_mlcorelib`
-- Python requirements:
-  - BigQuery: Python 3.9.0 to 3.11.10
-  - Snowflake: Python ≥ 3.9.0 and < 3.11.0
+- Python 3.10 to 3.13, with profiles-rudderstack 0.26.5 or above and profiles_mlcorelib 0.10 or above. Older versions need Python 3.10
 - Update pb_project.yaml to include:
 ```yaml
 python_requirements:

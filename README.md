@@ -6,7 +6,7 @@ The Profiles MCP Server enables you to build RudderStack Profiles projects using
 
 ## Prerequisites
 
-- **Python 3.10.x** installed on your system
+- **Python 3.13.x**. `uv` downloads it during setup if your system does not have it
 - **Data Warehouse Access** with appropriate permissions:
   - **Snowflake**: Read access to input tables and write access to output schema
   - **BigQuery**: Read access to input datasets and write access to output dataset
@@ -69,7 +69,7 @@ For other AI clients or if automatic integration fails:
    ```
 
    This will:
-   - Check for Python 3.10.x and `uv` package manager
+   - Check for Python 3.13.x and `uv` package manager
    - Install `uv` if not found
    - Create `.env` file if missing
    - Install all dependencies
@@ -133,7 +133,7 @@ If the MCP tools are not available or the server appears inactive:
    ```
 
 3. Common issues:
-   - **Python version**: Ensure Python 3.10.x is installed and in your PATH
+   - **Python version**: The server runs on Python 3.13.x. Re-run `./setup.sh` to let `uv` install it
    - **Missing dependencies**: Re-run `./setup.sh`
    - **Environment variables**: Verify `.env` file exists with your RudderStack PAT
    - **Permissions**: Ensure `scripts/start.sh` is executable (`chmod +x scripts/start.sh`)
@@ -205,7 +205,7 @@ If you need to manually configure your AI client's MCP settings, use the followi
 
 ### For Developers
 
-**Contributing**: Contributions are welcome! Please ensure Python 3.10.x compatibility and follow the existing code patterns
+**Contributing**: Contributions are welcome! Please ensure Python 3.13.x compatibility and follow the existing code patterns
 
 
 ## License

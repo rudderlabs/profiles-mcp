@@ -70,9 +70,9 @@ else
     print_warning "uv binary not found after installation; cannot update start.sh"
 fi
 
-# Check for python3.10 availability
-if ! command -v python3.10 &> /dev/null; then
-    print_warning "python3.10 is not installed or not found in PATH. If you encounter issues, please install Python 3.10."
+# uv downloads Python 3.13 when the machine does not have it
+if ! command -v python3.13 &> /dev/null; then
+    print_warning "python3.13 is not installed or not found in PATH. uv will download it."
 fi
 
 
@@ -131,7 +131,7 @@ if [[ "$USE_PB_QUERY_LOWER" == "true" || "$USE_PB_QUERY_LOWER" == "1" || "$USE_P
     print_status "USE_PB_QUERY is enabled; verifying pb CLI availability..."
     if ! uv run pb version > /dev/null 2>&1; then
         print_warning "pb CLI not found after dependency sync. Installing profiles-rudderstack..."
-        if ! uv pip install "profiles-rudderstack>=0.24.0"; then
+        if ! uv pip install "profiles-rudderstack>=0.26.5"; then
             print_error "Failed to install profiles-rudderstack (pb CLI)"
             exit 1
         fi
@@ -158,9 +158,9 @@ fi
 chmod +x scripts/start.sh
 print_status "Ensured scripts/start.sh is executable"
 
-# Ensure .python-version is set to 3.10.13
+# Ensure .python-version is set to 3.13
 PYTHON_VERSION_FILE=".python-version"
-REQUIRED_PYTHON_MAJOR_MINOR="3.10"
+REQUIRED_PYTHON_MAJOR_MINOR="3.13"
 if [ ! -f "$PYTHON_VERSION_FILE" ]; then
     print_error ".python-version file is missing. Please create it with the line: $REQUIRED_PYTHON_MAJOR_MINOR"
     exit 1
