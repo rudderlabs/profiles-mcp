@@ -19,7 +19,7 @@ dependencies = [
     "rudder-sdk-python>=2.1.4",
     "profiles-mlcorelib>=0.8.1",
     "profiles-rudderstack>=0.24.0",
-    "kaleido==0.2.1",
+    "kaleido==1.5.2",
     "requests>=2.31.0",
     "google-cloud-bigquery>=3.27.0",
     "databricks-sql-connector>=2.0.0",
