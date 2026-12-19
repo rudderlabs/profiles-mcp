@@ -492,10 +492,6 @@ class ProfilesTools:
         if not check_python_version(python_executable):
             return {"status": "failure", "messages": messages, "errors": errors}
 
-        pip_executable = find_executable("pip3") or find_executable("pip")
-        if not pip_executable:
-            return {"status": "failure", "messages": messages, "errors": errors}
-
         readme_path = os.path.join(abs_project_path, "README.md")
         readme_content = ""
         readme_writestatus_msg = ""
