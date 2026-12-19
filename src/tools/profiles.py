@@ -17,6 +17,11 @@ from utils.environment import is_cloud_based_environment
 
 logger = setup_logger(__name__)
 
+# profiles-mlcorelib 0.10 is tested on these Python versions, and profiles-rudderstack 0.26 supports them.
+MIN_PYTHON = (3, 10)
+MAX_PYTHON = (3, 13)
+SUPPORTED_PYTHON = f"Python {MIN_PYTHON[0]}.{MIN_PYTHON[1]} to {MAX_PYTHON[0]}.{MAX_PYTHON[1]}"
+
 
 def str_presenter(dumper, data):
     if data.count("\n") > 0:
@@ -386,7 +391,7 @@ class ProfilesTools:
         Sets up a new profiles project in the specified directory using pip and venv.
         Steps:
         1. Ensure the project directory exists.
-        2. Verify Python 3.10 is installed.
+        2. Verify Python 3.10 to 3.13 is installed.
         3. Create a Python virtual environment (unless running in kubernetes pod environment).
         4. Install the profiles-rudderstack package using pip (unless running in kubernetes pod).
         5. Return a status dict with messages and errors.
@@ -425,14 +430,16 @@ class ProfilesTools:
                     check=True,
                 )
                 version_str = result.stdout.strip()
-                # Parse the output which looks like "(3, 10)"
+                # Parse the output which looks like "(3, 13)"
                 version_tuple = eval(version_str)
-                if version_tuple[0] != 3 or version_tuple[1] != 10:
+                if not MIN_PYTHON <= version_tuple <= MAX_PYTHON:
                     errors.append(
-                        f"Python version {version_tuple[0]}.{version_tuple[1]} detected. Python 3.10 is required."
+                        f"Python version {version_tuple[0]}.{version_tuple[1]} detected. {SUPPORTED_PYTHON} is required."
                     )
                     return False
-                messages.append(f"Python 3.10 detected. Version requirement satisfied.")
+                messages.append(
+                    f"Python {version_tuple[0]}.{version_tuple[1]} detected. Version requirement satisfied."
+                )
                 return True
             except Exception as e:
                 errors.append(f"Failed to check Python version: {e}")
@@ -483,10 +490,6 @@ class ProfilesTools:
 
         # Check Python version
         if not check_python_version(python_executable):
-            return {"status": "failure", "messages": messages, "errors": errors}
-
-        pip_executable = find_executable("pip3") or find_executable("pip")
-        if not pip_executable:
             return {"status": "failure", "messages": messages, "errors": errors}
 
         readme_path = os.path.join(abs_project_path, "README.md")
