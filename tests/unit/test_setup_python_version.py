@@ -27,6 +27,7 @@ def test_setup_accepts_supported_python(tmp_path, monkeypatch, minor):
 
     assert result["status"] == "success", result["errors"]
     assert result["errors"] == []
+    assert f"Python 3.{minor} detected. Version requirement satisfied." in result["messages"]
 
 
 @pytest.mark.parametrize("version", [(2, 7), (3, 9), (3, 14), (4, 10)])

@@ -72,7 +72,7 @@ fi
 
 # uv downloads Python 3.13 when the machine does not have it
 if ! command -v python3.13 &> /dev/null; then
-    print_warning "python3.13 is not installed or not found in PATH. uv will download it."
+    print_warning "python3.13 is not installed or not found in PATH. uv downloads it unless Python downloads are disabled."
 fi
 
 
@@ -149,7 +149,7 @@ fi
 
 # Update MCP configuration using Python script
 print_status "Updating MCP configuration..."
-if ! python3 scripts/update_mcp_config.py; then
+if ! uv run python scripts/update_mcp_config.py; then
     print_error "Failed to update MCP configuration"
     exit 1
 fi

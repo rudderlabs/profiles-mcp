@@ -468,7 +468,7 @@ Central configuration in `constants.py` includes file paths, vector database set
 ### 6.4 Deployment Considerations
 
 #### Dependencies
-- **Python 3.13**: The version that scheduled Profiles runs use
+- **Python 3.13**: Set by `requires-python` in `pyproject.toml`. Scheduled Profiles runs use the same version
 - **FastMCP**: Server framework
 - **Vector Database**: For document search
 - **Data Warehouse Connectors**: Snowflake and BigQuery integrations

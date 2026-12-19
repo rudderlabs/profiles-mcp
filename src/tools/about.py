@@ -66,7 +66,7 @@ source .venv/bin/activate
 
 # Install required packages
 pip install profiles-rudderstack
-pip install profiles_mlcorelib>=0.8.1
+pip install "profiles_mlcorelib>=0.10.3"
 ```"""
 
         return virtual_env_section
@@ -1144,7 +1144,7 @@ entity_var:
 ## Prerequisites
 - An active RudderStack Profiles project (v0.22.0 or above) using Snowflake or BigQuery. If an older version, you can upgrade to v0.22.0 by running `pip install --upgrade profiles-rudderstack`
 - Install the profiles_mlcorelib library: `pip install --upgrade profiles_mlcorelib`
-- Python 3.10 to 3.13, with profiles-rudderstack 0.26.5 or above and profiles_mlcorelib 0.10 or above. Older versions need Python 3.10
+- Python 3.10 to 3.13. Use profiles-rudderstack 0.26.5 or above and profiles_mlcorelib 0.10.3 or above.
 - Update pb_project.yaml to include:
 ```yaml
 python_requirements:

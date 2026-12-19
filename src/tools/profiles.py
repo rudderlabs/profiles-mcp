@@ -20,7 +20,7 @@ logger = setup_logger(__name__)
 # profiles-mlcorelib 0.10 is tested on these Python versions, and profiles-rudderstack 0.26 supports them.
 MIN_PYTHON = (3, 10)
 MAX_PYTHON = (3, 13)
-SUPPORTED_PYTHON = "Python 3.10 to 3.13"
+SUPPORTED_PYTHON = f"Python {MIN_PYTHON[0]}.{MIN_PYTHON[1]} to {MAX_PYTHON[0]}.{MAX_PYTHON[1]}"
 
 
 def str_presenter(dumper, data):

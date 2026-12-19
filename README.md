@@ -6,7 +6,7 @@ The Profiles MCP Server enables you to build RudderStack Profiles projects using
 
 ## Prerequisites
 
-- **Python 3.13.x**. `uv` downloads it during setup if your system does not have it
+- **Python 3.13.x**: `uv` downloads it during setup if your system does not have it
 - **Data Warehouse Access** with appropriate permissions:
   - **Snowflake**: Read access to input tables and write access to output schema
   - **BigQuery**: Read access to input datasets and write access to output dataset
