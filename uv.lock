@@ -1708,7 +1708,7 @@ wheels = [
 
 [[package]]
 name = "profiles-rudderstack"
-version = "0.26.13"
+version = "0.26.14"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "boto3" },
@@ -1729,19 +1729,19 @@ dependencies = [
     { name = "sqlalchemy-bigquery" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ef/ad/7351f59eb9b7f1485e973f3bb3b3fc7dfc2cd74f59b83cb8bcbbfafaa4c1/profiles_rudderstack-0.26.13-py3-none-any.whl", hash = "sha256:ebfddb463bb1ce4c154fdaa486790f509d86039496bbc734df8c8a401f8176bf", size = 55665, upload-time = "2026-12-15T17:09:33.868Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/d9/c43a36a8277885ca281f42e65e3bfb825f8467f59711f0470b50bb5fdafb/profiles_rudderstack-0.26.14-py3-none-any.whl", hash = "sha256:73b52848f42dd17a542648add71abb5011e0d7e28289fd1f2aa3ac16df36df34", size = 55666, upload-time = "2026-12-17T19:50:51.936Z" },
 ]
 
 [[package]]
 name = "profiles-rudderstack-bin"
-version = "0.26.13"
+version = "0.26.14"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/86/64/2fd87048cb15d33bc4c8bb3c98068cbe4cf184e924301c74db735a70ff6d/profiles_rudderstack_bin-0.26.13-py3-none-macosx_10_9_universal2.whl", hash = "sha256:e17fb96634367b9b995634285630cf18df3383b7b2a325c1fb39b36e1ea781d5", size = 38241032, upload-time = "2026-12-15T17:09:37.318Z" },
-    { url = "https://files.pythonhosted.org/packages/fc/ac/9f4c9482c6528d2f7f0cc546b41249687a81fcc851dae45d91cf90974329/profiles_rudderstack_bin-0.26.13-py3-none-macosx_10_9_x86_64.whl", hash = "sha256:00a46e4ffd2361e434bdb7c7155b1001f4ea4b5c7753a6c61e64b3bf5d03ea8d", size = 41213505, upload-time = "2026-12-15T17:09:40.466Z" },
-    { url = "https://files.pythonhosted.org/packages/e1/3e/3e3bfccd2a1465ad17e131e2e17ec35862255e7a1a4fe3aeb193ff390f2c/profiles_rudderstack_bin-0.26.13-py3-none-manylinux2014_aarch64.whl", hash = "sha256:d100b8fdb32e9825440e6134eafb484e449e2fa5122e5f05020c91cfa68d48d6", size = 37472882, upload-time = "2026-12-15T17:09:43.706Z" },
-    { url = "https://files.pythonhosted.org/packages/34/47/8be7cf269f5ec60685edde19c4b8459b05e589ed092d8bad20e0ae9dc1e5/profiles_rudderstack_bin-0.26.13-py3-none-manylinux2014_x86_64.whl", hash = "sha256:231d531d0680ecdde475a82bbca5a379aa06daf00418d8605076d7536582b8ff", size = 41536332, upload-time = "2026-12-15T17:09:47.126Z" },
-    { url = "https://files.pythonhosted.org/packages/d6/e0/d215546fe7bfa1790be96e4f039819052244ec91d2ec6434269552b158e1/profiles_rudderstack_bin-0.26.13-py3-none-win_amd64.whl", hash = "sha256:c27ac6f214433a2118f33989dd9cbfb784f8b15c6dfbbd9be35f1418b674e8ce", size = 42147411, upload-time = "2026-12-15T17:09:50.792Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/8e/a9cee141f1ce3144aed2f7ffee68b793feedf3055951534a915fd6ca7977/profiles_rudderstack_bin-0.26.14-py3-none-macosx_10_9_universal2.whl", hash = "sha256:f2386557f476a572692b6467b9816f6ada1db1e8ab226c172add2c1a2c787062", size = 38230596, upload-time = "2026-12-17T19:51:07.028Z" },
+    { url = "https://files.pythonhosted.org/packages/52/b5/ad1be85e1032cf574c289f3462964a52dc0f639a240babafd97fcf1c4d98/profiles_rudderstack_bin-0.26.14-py3-none-macosx_10_9_x86_64.whl", hash = "sha256:afd4923b03c15bbe631a8a241d545eb4c774f4963d691107293201d4666e4f8e", size = 41201014, upload-time = "2026-12-17T19:51:10.736Z" },
+    { url = "https://files.pythonhosted.org/packages/a8/3b/de3a9e7a0d0dba556f177fac30209aa1b07273e797d3e5aa6d5fc2495cc1/profiles_rudderstack_bin-0.26.14-py3-none-manylinux2014_aarch64.whl", hash = "sha256:733a8abf115d3d07f7105b3bd1f81ede3a9b3c1fd9b6fd1c6c8ba3cae3cc48fb", size = 37467326, upload-time = "2026-12-17T19:51:14.346Z" },
+    { url = "https://files.pythonhosted.org/packages/5d/7f/7b454f54ca97bbb84bdbdbd33b63eb37089b380bf3703e27e0bcff91f717/profiles_rudderstack_bin-0.26.14-py3-none-manylinux2014_x86_64.whl", hash = "sha256:400b594769e199fc725cfadbfe692c2260f89f5271aeeb88239bf9e821f76824", size = 41534191, upload-time = "2026-12-17T19:51:18.735Z" },
+    { url = "https://files.pythonhosted.org/packages/34/0d/ea9ce4ab3e459dffcc7b6761bfe9266e15e1e3510e53f752b8a674621adf/profiles_rudderstack_bin-0.26.14-py3-none-win_amd64.whl", hash = "sha256:0ea2065ee68fcb208fea8c0196e3f45d1c1ed3e6102d3b25f9305db89e124971", size = 42140671, upload-time = "2026-12-17T19:51:22.376Z" },
 ]
 
 [[package]]
@@ -2288,7 +2288,7 @@ wheels = [
 
 [[package]]
 name = "rudder-sdk-python"
-version = "2.2.2"
+version = "2.2.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "backoff" },
@@ -2298,9 +2298,9 @@ dependencies = [
     { name = "python-dotenv" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/93/83/d9b0e970bbe4b8ab17d3e4464b854940a55ccac9a7e3c04c93ff2c98cc0a/rudder_sdk_python-2.2.2.tar.gz", hash = "sha256:e5c275d16f0332ae9ecab06628cbc8cc79e6ccf2f17f352d3f7f8b1c0e8e96b6", size = 31646, upload-time = "2026-12-07T08:25:21.222Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/cb/15/8c17026c1ce2f0af501168d514eebf9f05f75c0d3a7e6becbfb3e2c40a25/rudder_sdk_python-2.2.3.tar.gz", hash = "sha256:d614fae0d1cdf0d567a92f05f09ea041343cbf91cb4b8196939a4d41da12a3b8", size = 31664, upload-time = "2026-12-17T11:21:26.395Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/e9/e2a772a1ac4c8a4ebf508d097ccdc3ba5386fb358d7916297d9dbd43acaf/rudder_sdk_python-2.2.2-py2.py3-none-any.whl", hash = "sha256:d76665b868ea945e1128137a1a2fd49f111ea43250dfe85873ae38677b9f9f68", size = 39506, upload-time = "2026-12-07T08:25:19.924Z" },
+    { url = "https://files.pythonhosted.org/packages/e9/90/34a940ac6d0b2ff06ed005b8c1fe95732d381efa95e74388586ae4747fae/rudder_sdk_python-2.2.3-py2.py3-none-any.whl", hash = "sha256:ed7117d6cb9cf5636f2d470b34da046a7ea6ee3d348b25965508b41b18d2d73c", size = 39508, upload-time = "2026-12-17T11:21:25.247Z" },
 ]
 
 [[package]]
