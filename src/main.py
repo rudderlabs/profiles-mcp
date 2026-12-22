@@ -597,7 +597,7 @@ def setup_new_profiles_project(ctx: Context, project_path: str) -> dict:
     - **Environment Issues**: When encountering Python or dependency problems at ANY stage
     - **Missing Dependencies**: When `pb` commands fail due to missing packages
     - **Virtual Environment Problems**: When existing venv is broken or corrupted
-    - **Python Version Issues**: When Python 3.10+ is not available in current environment
+    - **Python Version Issues**: When Python 3.10 to 3.13 is not available in current environment
 
     **PREFERRED OVER**: Manual conda environments, pip installs, or other package management approaches
 
@@ -607,7 +607,7 @@ def setup_new_profiles_project(ctx: Context, project_path: str) -> dict:
 
     **Environment Setup Steps:**
     1. Creates the project directory if it doesn't exist.
-    2. Checks if Python 3.10 is installed.
+    2. Checks if Python 3.10 to 3.13 is installed.
     3. Creates a Python virtual environment (.venv) in the project directory.
     4. Installs the profiles-rudderstack package in the virtual environment.
     5. Installs the profiles_mlcorelib package in the virtual environment.
